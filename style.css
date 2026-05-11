@@ -1,0 +1,30 @@
+.border {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+img {
+    width: 50%;
+}
+
+body {
+    margin-right: 2%;
+    margin-left: 2%;
+
+    background-color: moccasin;
+}
+
+p {
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+.index {
+    margin-left: 25%;
+    margin-right: 65%;
+
+    background-color: white;
+
+    padding: 10px;
+}
